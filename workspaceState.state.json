@@ -1,0 +1,43 @@
+{
+  "workspaceFoldersFilePaths": [
+    "c:\\Users\\amatute\\Documents\\BASE DE DATOS\\aplicaciones\\TasaBCV/"
+  ],
+  "symbols": [],
+  "activeFileDiagnostics": [],
+  "activeTextEditor": {
+    "selections": [
+      {
+        "anchor": {
+          "line": 10,
+          "character": 53
+        },
+        "active": {
+          "line": 10,
+          "character": 53
+        },
+        "isReversed": true
+      }
+    ],
+    "documentFilePath": "c:\\Users\\amatute\\AppData\\Roaming\\Code\\User\\settings.json",
+    "visibleRanges": [
+      {
+        "start": {
+          "line": 0,
+          "character": 0
+        },
+        "end": {
+          "line": 11,
+          "character": 1
+        }
+      }
+    ],
+    "languageId": "jsonc"
+  },
+  "debugConsoleOutput": "",
+  "terminalBuffer": "",
+  "terminalSelection": "",
+  "terminalShellType": "powershell",
+  "repoContexts": [],
+  "notebookDocumentFilePaths": [],
+  "textDocumentFilePaths": []
+}

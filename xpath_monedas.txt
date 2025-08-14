@@ -1,0 +1,12 @@
+        #xpath dolar
+        xpath_dolar      = '//*[@id="dolar"]/div/div/div[2]/strong' # Renombrado para claridad
+        xpath_dolar_logo = '//*[@id="dolar"]/div/div/div[1]/img' # Renombrado para claridad
+        #xpath euro
+        xpath_euro       = '//*[@id="euro"]/div/div/div[2]/strong' # Renombrado para claridad
+        xpath_euro_logo  = '//*[@id="euro"]/div/div/div[1]/img' # Renombrado para claridad
+        #xpath 
+        xpath_rublo       = '//*[@id="rublo"]/div/div/div[2]/strong' # Renombrado para claridad
+        xpath_rublo_logo  = '//*[@id="rublo"]/div/div/div[1]/img' # Renombrado para claridad
+        #xpath 
+        xpath_lira       = '//*[@id="lira"]/div/div/div[2]/strong' # Renombrado para claridad
+        xpath_lira_logo  = '//*[@id="lira"]/div/div/div[1]/img' # Renombrado para claridad
